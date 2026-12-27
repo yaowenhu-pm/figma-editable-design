@@ -1,33 +1,33 @@
-# 用 Codex 写 Figma 设计稿
+# 用 Codex 做可编辑的 Figma 设计稿
 
-让 Codex 直接在 Figma 里画稿、按反馈修改，得到可编辑的设计稿。把设计流程沉淀成 Skill，以后不用反复写长 Prompt。
+给 Codex 一个有编辑权限的 Figma 文件和具体需求，让它把文字、按钮和容器做成能单独修改的图层。交付时应能点开节点链接，选中标题，继续改字。
 
-## 从 GitHub 安装
+**第一次可以只改一行文字。** 在获准使用的空白文件里新建一张测试卡片，把“标题”改成“本周计划”。如果只能拿到图片，先核对连接能力。
 
-把下面这段话发给自己的 Codex，由它直接从仓库获取并安装：
+## 先看当前能做什么
+
+| 现在的条件 | 下一步 | 成功的标志 |
+|---|---|---|
+| 已有可写入的 Figma 工具 | 确认目标文件、页面与节点，直接试做 | 在 Figma 能选中并修改标题，回读内容一致 |
+| 能获取截图或读节点 | 核实工具是否支持创建、写入和导出 | 只有读取能力时，交付修改说明并标明尚未写入 |
+| 尚未连接 | 在[接入说明](figma-editable-design/references/figma-connection.md)中选择一条路线 | 能读取目标文件并完成一次获准的写入测试 |
+
+## 安装工作流
+
+这份仓库提供工作方法和接入说明。Figma 账号、目标文件编辑权限和实际写入工具需要另行准备。把这段话交给 Codex 即可安装。
 
 ```text
-请从 https://github.com/yaowenhu-pm/figma-editable-design
-获取 figma-editable-design 子目录，安装到我当前 Codex 支持的用户 Skills 目录。
-保留完整目录；已有同名 Skill 时先比对并备份。
-安装后读取 SKILL.md，并帮我连接 Figma，优先复用已有的 Figma 写入工具。
+从 https://github.com/yaowenhu-pm/figma-editable-design 取得 figma-editable-design 子目录。
+将完整目录安装到当前用户的 Skills 目录。同名版本先比较并备份。
+读完 SKILL.md 后检查现有 Figma 工具，说明当前能读取、写入和导出的内容。
 ```
 
-## 使用
-
-连接完成后，提供 Figma 链接和需求：
+## 试一张卡片
 
 ```text
-用 $figma-editable-design。
-Figma 文件：<你的文件链接>
-需求：<要设计或修改什么>
-先画一张核心页面，给我可编辑的设计稿、节点链接和预览。
+使用 $figma-editable-design。请在 <测试文件链接> 的空白页做一张任务卡。
+标题为“本周计划”，下面放两行待办和一个“添加任务”按钮。
+让我能分别改文字和按钮。完成后回读图层，给我节点链接和预览。
 ```
 
-继续修改时，直接给出节点链接和修改意见即可。
-
-## 连接 Figma
-
-绘图由 Figma 插件／MCP 完成，需要你自己的 Figma 账号和文件编辑权限。优先复用已有的写入工具，也可使用当前采用的 [Grab / cursor-talk-to-figma-mcp](https://github.com/grab/cursor-talk-to-figma-mcp)。
-
-详细配置见 [Figma 接入说明](figma-editable-design/references/figma-connection.md)，工作流程见 [SKILL.md](figma-editable-design/SKILL.md)。
+继续修改时给出刚才的节点链接。如果写入超时，先回读已经存在的节点，避免重复创建。更多输入范例和验收要求见[工作流程](figma-editable-design/SKILL.md)。
